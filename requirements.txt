@@ -17,7 +17,7 @@ pydantic==2.13.3
 pydantic_core==2.46.3
 python-dotenv==1.2.2
 python-jose==3.5.0
-python-multipart==0.0.27
+python-multipart==0.0.31
 psycopg[binary]==3.2.12
 PyYAML==6.0.3
 pytest==9.0.3
